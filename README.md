@@ -68,15 +68,6 @@ Contributions are welcome through issues and pull requests.
   Open a PR against `main` that explains what changed and why, and link the issue it
   addresses. Keep PRs small and focused.
 
-## Made by
-
-- [Cresol3127](https://github.com/Cresol3127) (me)
-- [clwr2007](https://github.com/clwr2007)
-- [ullash-naik](https://github.com/ullash-naik)
-- [Atharva1232](https://github.com/Atharva1232)
-
-Thanks for building this together.
-
 ## License
 
 MIT. See [`LICENSE`](LICENSE.md).
